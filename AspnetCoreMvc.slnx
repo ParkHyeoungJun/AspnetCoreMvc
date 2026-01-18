@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="AspnetCoreMvc.Model/AspnetCoreMvc.Model.csproj" />
+  <Project Path="AspnetCoreMvc.SqlServer/AspnetCoreMvc.SqlServer.sqlproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="AspnetCoreMvc/AspnetCoreMvc.csproj" />
+</Solution>
